@@ -1,0 +1,50 @@
+{
+  "en": [
+    {
+      "code": "en-US",
+      "flag": "https://api.langeek.co/v1/assets/flags/us.png",
+      "hasTTS": true
+    },
+    {
+      "code": "en-GB",
+      "flag": "https://api.langeek.co/v1/assets/flags/gb.png",
+      "hasTTS": true
+    }
+  ],
+  "fr": [
+    {
+      "code": "fr",
+      "flag": "https://api.langeek.co/v1/assets/flags/fr.png",
+      "hasTTS": true
+    },
+    {
+      "code": "fr-CA",
+      "flag": "https://api.langeek.co/v1/assets/flags/ca.png",
+      "hasTTS": true
+    }
+  ],
+  "es": [
+    {
+      "code": "es-MX",
+      "flag": "https://api.langeek.co/v1/assets/flags/mx.png",
+      "hasTTS": true
+    },
+    {
+      "code": "es",
+      "flag": "https://api.langeek.co/v1/assets/flags/es.png",
+      "hasTTS": true
+    }
+  ],
+  "de": [
+    {
+      "code": "de",
+      "flag": "https://api.langeek.co/v1/assets/flags/de.png",
+      "hasTTS": true
+    },
+    {
+      "code": "de-AT",
+      "flag": "https://api.langeek.co/v1/assets/flags/at.png",
+      "hasTTS": false
+    }
+  ]
+}

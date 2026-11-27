@@ -1,0 +1,221 @@
+[
+    {
+        "id": "ar",
+        "label": "Arabic"
+    },
+    {
+        "id": "az",
+        "label": "Azerbaijani"
+    },
+    {
+        "id": "bn",
+        "label": "Bengali"
+    },
+    {
+        "id": "my",
+        "label": "Burmese"
+    },
+    {
+        "id": "cs",
+        "label": "Czech"
+    },
+    {
+        "id": "nl",
+        "label": "Dutch"
+    },
+    {
+        "id": "en",
+        "label": "English"
+    },
+    {
+        "id": "fr",
+        "label": "French"
+    },
+    {
+        "id": "de",
+        "label": "German"
+    },
+    {
+        "id": "el",
+        "label": "Greek"
+    },
+    {
+        "id": "gu",
+        "label": "Gujarati"
+    },
+    {
+        "id": "ha",
+        "label": "Hausa"
+    },
+    {
+        "id": "he",
+        "label": "Hebrew"
+    },
+    {
+        "id": "hi",
+        "label": "Hindi"
+    },
+    {
+        "id": "hu",
+        "label": "Hungarian"
+    },
+    {
+        "id": "it",
+        "label": "Italian"
+    },
+    {
+        "id": "ja",
+        "label": "Japanese"
+    },
+    {
+        "id": "jv",
+        "label": "Javanese"
+    },
+    {
+        "id": "kn",
+        "label": "Kannada"
+    },
+    {
+        "id": "kk",
+        "label": "Kazakh"
+    },
+    {
+        "id": "ko",
+        "label": "Korean"
+    },
+    {
+        "id": "ku",
+        "label": "Kurdish"
+    },
+    {
+        "id": "mag",
+        "label": "Magahi"
+    },
+    {
+        "id": "mg",
+        "label": "Malagasy"
+    },
+    {
+        "id": "ms",
+        "label": "Malay"
+    },
+    {
+        "id": "man",
+        "label": "Mandarin"
+    },
+    {
+        "id": "mr",
+        "label": "Marathi"
+    },
+    {
+        "id": "ne",
+        "label": "Nepali"
+    },
+    {
+        "id": "ory",
+        "label": "Odia"
+    },
+    {
+        "id": "pa",
+        "label": "Panjabi / Punjabi"
+    },
+    {
+        "id": "ps",
+        "label": "Pashto"
+    },
+    {
+        "id": "fa",
+        "label": "Persian"
+    },
+    {
+        "id": "pl",
+        "label": "Polish"
+    },
+    {
+        "id": "pt",
+        "label": "Portuguese"
+    },
+    {
+        "id": "ro",
+        "label": "Romanian"
+    },
+    {
+        "id": "ru",
+        "label": "Russian"
+    },
+    {
+        "id": "sh",
+        "label": "Serbo-Croatian"
+    },
+    {
+        "id": "sd",
+        "label": "Sindhi"
+    },
+    {
+        "id": "so",
+        "label": "Somalia"
+    },
+    {
+        "id": "es",
+        "label": "Spanish"
+    },
+    {
+        "id": "su",
+        "label": "Sundanese"
+    },
+    {
+        "id": "sv",
+        "label": "Swedish"
+    },
+    {
+        "id": "tl",
+        "label": "Tagalog / Filipino"
+    },
+    {
+        "id": "tg",
+        "label": "Tajik"
+    },
+    {
+        "id": "ta",
+        "label": "Tamil"
+    },
+    {
+        "id": "te",
+        "label": "Telugu"
+    },
+    {
+        "id": "th",
+        "label": "Thai"
+    },
+    {
+        "id": "tr",
+        "label": "Turkish"
+    },
+    {
+        "id": "tk",
+        "label": "Turkmen"
+    },
+    {
+        "id": "uk",
+        "label": "Ukrainian"
+    },
+    {
+        "id": "ur",
+        "label": "Urdu"
+    },
+    {
+        "id": "uz",
+        "label": "Uzbek"
+    },
+    {
+        "id": "vi",
+        "label": "Vietnamese"
+    },{
+        "id": "kg",
+        "label": "Kyrgyz"
+    },
+    {
+        "id": "ot",
+        "label": "Other"
+    }
+]

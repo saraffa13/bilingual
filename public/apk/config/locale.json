@@ -1,0 +1,664 @@
+[
+  {
+    "code": "en",
+    "title": "English",
+    "localizedTitle": "English",
+    "flag": "https://api.langeek.co/v1/assets/flags/en.png",
+    "dstLangs": [
+      {
+        "code": "en",
+        "title": "English",
+        "localizedTitle": "English",
+        "flag": "https://api.langeek.co/v1/assets/flags/en.png"
+      },
+      {
+        "code": "fr",
+        "title": "French",
+        "localizedTitle": "Français",
+        "flag": "https://api.langeek.co/v1/assets/flags/fr.png"
+      },
+      {
+        "code": "es",
+        "title": "Spanish",
+        "localizedTitle": "Española",
+        "flag": "https://api.langeek.co/v1/assets/flags/es.png"
+      },
+      {
+        "code": "tr",
+        "title": "Turkish",
+        "localizedTitle": "Türkçe",
+        "flag": "https://api.langeek.co/v1/assets/flags/tr.png"
+      },
+      {
+        "code": "it",
+        "title": "Italian",
+        "localizedTitle": "Italiana",
+        "flag": "https://api.langeek.co/v1/assets/flags/it.png"
+      },
+      {
+        "code": "ru",
+        "title": "Russian",
+        "localizedTitle": "русский",
+        "flag": "https://api.langeek.co/v1/assets/flags/ru.png"
+      },
+      {
+        "code": "uk",
+        "title": "Ukrainian",
+        "localizedTitle": "українська",
+        "flag": "https://api.langeek.co/v1/assets/flags/uk.png"
+      },
+      {
+        "code": "vi",
+        "title": "Vietnamese",
+        "localizedTitle": "tiếng Việt",
+        "flag": "https://api.langeek.co/v1/assets/flags/vi.png"
+      },
+      {
+        "code": "hi",
+        "title": "Hindi",
+        "localizedTitle": "हिन्दी",
+        "flag": "https://api.langeek.co/v1/assets/flags/hi.png"
+      },
+      {
+        "code": "ar",
+        "title": "Arabic",
+        "localizedTitle": "العربية",
+        "flag": "https://api.langeek.co/v1/assets/flags/ar.png"
+      },
+      {
+        "code": "fil",
+        "title": "Filipino",
+        "localizedTitle": "Filipino",
+        "flag": "https://api.langeek.co/v1/assets/flags/fil.png"
+      },
+      {
+        "code": "fa",
+        "title": "Persian",
+        "localizedTitle": "فارسی",
+        "flag": "https://api.langeek.co/v1/assets/flags/fa.png"
+      },
+      {
+        "code": "id",
+        "title": "bahasa Indonesia",
+        "localizedTitle": "bahasa Indonesia",
+        "flag": "https://api.langeek.co/v1/assets/flags/id.png"
+      },
+      {
+        "code": "de",
+        "title": "German",
+        "localizedTitle": "Deutsch",
+        "flag": "https://api.langeek.co/v1/assets/flags/de.png"
+      },
+      {
+        "code": "pt",
+        "title": "Portuguese",
+        "localizedTitle": "português",
+        "flag": "https://api.langeek.co/v1/assets/flags/pt.png"
+      },
+      {
+        "code": "ja",
+        "title": "Japanese",
+        "localizedTitle": "日本語",
+        "flag": "https://api.langeek.co/v1/assets/flags/ja.png"
+      },
+      {
+        "code": "zh",
+        "title": "Chinese",
+        "localizedTitle": "汉语",
+        "flag": "https://api.langeek.co/v1/assets/flags/zh.png"
+      },
+      {
+        "code": "ko",
+        "title": "Korean",
+        "localizedTitle": "한국어",
+        "flag": "https://api.langeek.co/v1/assets/flags/ko.png"
+      },
+      {
+        "code": "pl",
+        "title": "Polish",
+        "localizedTitle": "język polski",
+        "flag": "https://api.langeek.co/v1/assets/flags/pl.png"
+      },
+      {
+        "code": "el",
+        "title": "Greek",
+        "localizedTitle": "Ελληνικά",
+        "flag": "https://api.langeek.co/v1/assets/flags/el.png"
+      },
+      {
+        "code": "ur",
+        "title": "Urdu",
+        "localizedTitle": "اردو",
+        "flag": "https://api.langeek.co/v1/assets/flags/ur.png"
+      },
+      {
+        "code": "bn",
+        "title": "Bengali",
+        "localizedTitle": "বাংলা",
+        "flag": "https://api.langeek.co/v1/assets/flags/bn.png"
+      },
+      {
+        "code": "nl",
+        "title": "Dutch",
+        "localizedTitle": "Nederlandse taal",
+        "flag": "https://api.langeek.co/v1/assets/flags/nl.png"
+      },
+      {
+        "code": "sv",
+        "title": "Swedish",
+        "localizedTitle": "svenska",
+        "flag": "https://api.langeek.co/v1/assets/flags/sv.png"
+      },
+      {
+        "code": "cs",
+        "title": "Czech",
+        "localizedTitle": "čeština",
+        "flag": "https://api.langeek.co/v1/assets/flags/cz.png"
+      },
+      {
+        "code": "ro",
+        "title": "Romanian",
+        "localizedTitle": "Română",
+        "flag": "https://api.langeek.co/v1/assets/flags/ro.png"
+      },
+      {
+        "code": "hu",
+        "title": "Hungarian",
+        "localizedTitle": "Magyar",
+        "flag": "https://api.langeek.co/v1/assets/flags/hu.png"
+      }
+    ]
+  },
+  {
+    "code": "fr",
+    "title": "French",
+    "localizedTitle": "Français",
+    "flag": "https://api.langeek.co/v1/assets/flags/fr.png",
+    "dstLangs": [
+      {
+        "code": "en",
+        "title": "English",
+        "localizedTitle": "English",
+        "flag": "https://api.langeek.co/v1/assets/flags/en.png"
+      },
+      {
+        "code": "es",
+        "title": "Spanish",
+        "localizedTitle": "Española",
+        "flag": "https://api.langeek.co/v1/assets/flags/es.png"
+      },
+      {
+        "code": "tr",
+        "title": "Turkish",
+        "localizedTitle": "Türkçe",
+        "flag": "https://api.langeek.co/v1/assets/flags/tr.png"
+      },
+      {
+        "code": "it",
+        "title": "Italian",
+        "localizedTitle": "Italiana",
+        "flag": "https://api.langeek.co/v1/assets/flags/it.png"
+      },
+      {
+        "code": "ru",
+        "title": "Russian",
+        "localizedTitle": "русский",
+        "flag": "https://api.langeek.co/v1/assets/flags/ru.png"
+      },
+      {
+        "code": "uk",
+        "title": "Ukrainian",
+        "localizedTitle": "українська",
+        "flag": "https://api.langeek.co/v1/assets/flags/uk.png"
+      },
+      {
+        "code": "vi",
+        "title": "Vietnamese",
+        "localizedTitle": "tiếng Việt",
+        "flag": "https://api.langeek.co/v1/assets/flags/vi.png"
+      },
+      {
+        "code": "hi",
+        "title": "Hindi",
+        "localizedTitle": "हिन्दी",
+        "flag": "https://api.langeek.co/v1/assets/flags/hi.png"
+      },
+      {
+        "code": "ar",
+        "title": "Arabic",
+        "localizedTitle": "العربية",
+        "flag": "https://api.langeek.co/v1/assets/flags/ar.png"
+      },
+      {
+        "code": "fil",
+        "title": "Filipino",
+        "localizedTitle": "Filipino",
+        "flag": "https://api.langeek.co/v1/assets/flags/fil.png"
+      },
+      {
+        "code": "fa",
+        "title": "Persian",
+        "localizedTitle": "فارسی",
+        "flag": "https://api.langeek.co/v1/assets/flags/fa.png"
+      },
+      {
+        "code": "id",
+        "title": "bahasa Indonesia",
+        "localizedTitle": "bahasa Indonesia",
+        "flag": "https://api.langeek.co/v1/assets/flags/id.png"
+      },
+      {
+        "code": "de",
+        "title": "German",
+        "localizedTitle": "Deutsch",
+        "flag": "https://api.langeek.co/v1/assets/flags/de.png"
+      },
+      {
+        "code": "pt",
+        "title": "Portuguese",
+        "localizedTitle": "português",
+        "flag": "https://api.langeek.co/v1/assets/flags/pt.png"
+      },
+      {
+        "code": "ja",
+        "title": "Japanese",
+        "localizedTitle": "日本語",
+        "flag": "https://api.langeek.co/v1/assets/flags/ja.png"
+      },
+      {
+        "code": "zh",
+        "title": "Chinese",
+        "localizedTitle": "汉语",
+        "flag": "https://api.langeek.co/v1/assets/flags/zh.png"
+      },
+      {
+        "code": "ko",
+        "title": "Korean",
+        "localizedTitle": "한국어",
+        "flag": "https://api.langeek.co/v1/assets/flags/ko.png"
+      },
+      {
+        "code": "pl",
+        "title": "Polish",
+        "localizedTitle": "język polski",
+        "flag": "https://api.langeek.co/v1/assets/flags/pl.png"
+      },
+      {
+        "code": "el",
+        "title": "Greek",
+        "localizedTitle": "Ελληνικά",
+        "flag": "https://api.langeek.co/v1/assets/flags/el.png"
+      },
+      {
+        "code": "ur",
+        "title": "Urdu",
+        "localizedTitle": "اردو",
+        "flag": "https://api.langeek.co/v1/assets/flags/ur.png"
+      },
+      {
+        "code": "bn",
+        "title": "Bengali",
+        "localizedTitle": "বাংলা",
+        "flag": "https://api.langeek.co/v1/assets/flags/bn.png"
+      },
+      {
+        "code": "nl",
+        "title": "Dutch",
+        "localizedTitle": "Nederlandse taal",
+        "flag": "https://api.langeek.co/v1/assets/flags/nl.png"
+      },
+      {
+        "code": "sv",
+        "title": "Swedish",
+        "localizedTitle": "svenska",
+        "flag": "https://api.langeek.co/v1/assets/flags/sv.png"
+      },
+      {
+        "code": "cs",
+        "title": "Czech",
+        "localizedTitle": "čeština",
+        "flag": "https://api.langeek.co/v1/assets/flags/cz.png"
+      },
+      {
+        "code": "ro",
+        "title": "Romanian",
+        "localizedTitle": "Română",
+        "flag": "https://api.langeek.co/v1/assets/flags/ro.png"
+      },
+      {
+        "code": "hu",
+        "title": "Hungarian",
+        "localizedTitle": "Magyar",
+        "flag": "https://api.langeek.co/v1/assets/flags/hu.png"
+      }
+    ]
+  },
+  {
+    "code": "es",
+    "title": "Spanish",
+    "localizedTitle": "Española",
+    "flag": "https://api.langeek.co/v1/assets/flags/es.png",
+    "dstLangs": [
+      {
+        "code": "en",
+        "title": "English",
+        "localizedTitle": "English",
+        "flag": "https://api.langeek.co/v1/assets/flags/en.png"
+      },
+      {
+        "code": "fr",
+        "title": "French",
+        "localizedTitle": "Français",
+        "flag": "https://api.langeek.co/v1/assets/flags/fr.png"
+      },
+      {
+        "code": "tr",
+        "title": "Turkish",
+        "localizedTitle": "Türkçe",
+        "flag": "https://api.langeek.co/v1/assets/flags/tr.png"
+      },
+      {
+        "code": "it",
+        "title": "Italian",
+        "localizedTitle": "Italiana",
+        "flag": "https://api.langeek.co/v1/assets/flags/it.png"
+      },
+      {
+        "code": "ru",
+        "title": "Russian",
+        "localizedTitle": "русский",
+        "flag": "https://api.langeek.co/v1/assets/flags/ru.png"
+      },
+      {
+        "code": "uk",
+        "title": "Ukrainian",
+        "localizedTitle": "українська",
+        "flag": "https://api.langeek.co/v1/assets/flags/uk.png"
+      },
+      {
+        "code": "vi",
+        "title": "Vietnamese",
+        "localizedTitle": "tiếng Việt",
+        "flag": "https://api.langeek.co/v1/assets/flags/vi.png"
+      },
+      {
+        "code": "hi",
+        "title": "Hindi",
+        "localizedTitle": "हिन्दी",
+        "flag": "https://api.langeek.co/v1/assets/flags/hi.png"
+      },
+      {
+        "code": "ar",
+        "title": "Arabic",
+        "localizedTitle": "العربية",
+        "flag": "https://api.langeek.co/v1/assets/flags/ar.png"
+      },
+      {
+        "code": "fil",
+        "title": "Filipino",
+        "localizedTitle": "Filipino",
+        "flag": "https://api.langeek.co/v1/assets/flags/fil.png"
+      },
+      {
+        "code": "fa",
+        "title": "Persian",
+        "localizedTitle": "فارسی",
+        "flag": "https://api.langeek.co/v1/assets/flags/fa.png"
+      },
+      {
+        "code": "id",
+        "title": "bahasa Indonesia",
+        "localizedTitle": "bahasa Indonesia",
+        "flag": "https://api.langeek.co/v1/assets/flags/id.png"
+      },
+      {
+        "code": "de",
+        "title": "German",
+        "localizedTitle": "Deutsch",
+        "flag": "https://api.langeek.co/v1/assets/flags/de.png"
+      },
+      {
+        "code": "pt",
+        "title": "Portuguese",
+        "localizedTitle": "português",
+        "flag": "https://api.langeek.co/v1/assets/flags/pt.png"
+      },
+      {
+        "code": "ja",
+        "title": "Japanese",
+        "localizedTitle": "日本語",
+        "flag": "https://api.langeek.co/v1/assets/flags/ja.png"
+      },
+      {
+        "code": "zh",
+        "title": "Chinese",
+        "localizedTitle": "汉语",
+        "flag": "https://api.langeek.co/v1/assets/flags/zh.png"
+      },
+      {
+        "code": "ko",
+        "title": "Korean",
+        "localizedTitle": "한국어",
+        "flag": "https://api.langeek.co/v1/assets/flags/ko.png"
+      },
+      {
+        "code": "pl",
+        "title": "Polish",
+        "localizedTitle": "język polski",
+        "flag": "https://api.langeek.co/v1/assets/flags/pl.png"
+      },
+      {
+        "code": "el",
+        "title": "Greek",
+        "localizedTitle": "Ελληνικά",
+        "flag": "https://api.langeek.co/v1/assets/flags/el.png"
+      },
+      {
+        "code": "ur",
+        "title": "Urdu",
+        "localizedTitle": "اردو",
+        "flag": "https://api.langeek.co/v1/assets/flags/ur.png"
+      },
+      {
+        "code": "bn",
+        "title": "Bengali",
+        "localizedTitle": "বাংলা",
+        "flag": "https://api.langeek.co/v1/assets/flags/bn.png"
+      },
+      {
+        "code": "nl",
+        "title": "Dutch",
+        "localizedTitle": "Nederlandse taal",
+        "flag": "https://api.langeek.co/v1/assets/flags/nl.png"
+      },
+      {
+        "code": "sv",
+        "title": "Swedish",
+        "localizedTitle": "svenska",
+        "flag": "https://api.langeek.co/v1/assets/flags/sv.png"
+      },
+      {
+        "code": "cs",
+        "title": "Czech",
+        "localizedTitle": "čeština",
+        "flag": "https://api.langeek.co/v1/assets/flags/cz.png"
+      },
+      {
+        "code": "ro",
+        "title": "Romanian",
+        "localizedTitle": "Română",
+        "flag": "https://api.langeek.co/v1/assets/flags/ro.png"
+      },
+      {
+        "code": "hu",
+        "title": "Hungarian",
+        "localizedTitle": "Magyar",
+        "flag": "https://api.langeek.co/v1/assets/flags/hu.png"
+      }
+    ]
+  },
+  {
+    "code": "de",
+    "title": "German",
+    "localizedTitle": "Deutsch",
+    "flag": "https://api.langeek.co/v1/assets/flags/de.png",
+    "dstLangs": [
+      {
+        "code": "en",
+        "title": "English",
+        "localizedTitle": "English",
+        "flag": "https://api.langeek.co/v1/assets/flags/en.png"
+      },
+      {
+        "code": "fr",
+        "title": "French",
+        "localizedTitle": "Français",
+        "flag": "https://api.langeek.co/v1/assets/flags/fr.png"
+      },
+      {
+        "code": "es",
+        "title": "Spanish",
+        "localizedTitle": "Española",
+        "flag": "https://api.langeek.co/v1/assets/flags/es.png"
+      },
+      {
+        "code": "tr",
+        "title": "Turkish",
+        "localizedTitle": "Türkçe",
+        "flag": "https://api.langeek.co/v1/assets/flags/tr.png"
+      },
+      {
+        "code": "it",
+        "title": "Italian",
+        "localizedTitle": "Italiana",
+        "flag": "https://api.langeek.co/v1/assets/flags/it.png"
+      },
+      {
+        "code": "ru",
+        "title": "Russian",
+        "localizedTitle": "русский",
+        "flag": "https://api.langeek.co/v1/assets/flags/ru.png"
+      },
+      {
+        "code": "uk",
+        "title": "Ukrainian",
+        "localizedTitle": "українська",
+        "flag": "https://api.langeek.co/v1/assets/flags/uk.png"
+      },
+      {
+        "code": "vi",
+        "title": "Vietnamese",
+        "localizedTitle": "tiếng Việt",
+        "flag": "https://api.langeek.co/v1/assets/flags/vi.png"
+      },
+      {
+        "code": "hi",
+        "title": "Hindi",
+        "localizedTitle": "हिन्दी",
+        "flag": "https://api.langeek.co/v1/assets/flags/hi.png"
+      },
+      {
+        "code": "ar",
+        "title": "Arabic",
+        "localizedTitle": "العربية",
+        "flag": "https://api.langeek.co/v1/assets/flags/ar.png"
+      },
+      {
+        "code": "fil",
+        "title": "Filipino",
+        "localizedTitle": "Filipino",
+        "flag": "https://api.langeek.co/v1/assets/flags/fil.png"
+      },
+      {
+        "code": "fa",
+        "title": "Persian",
+        "localizedTitle": "فارسی",
+        "flag": "https://api.langeek.co/v1/assets/flags/fa.png"
+      },
+      {
+        "code": "id",
+        "title": "bahasa Indonesia",
+        "localizedTitle": "bahasa Indonesia",
+        "flag": "https://api.langeek.co/v1/assets/flags/id.png"
+      },
+      {
+        "code": "pt",
+        "title": "Portuguese",
+        "localizedTitle": "português",
+        "flag": "https://api.langeek.co/v1/assets/flags/pt.png"
+      },
+      {
+        "code": "ja",
+        "title": "Japanese",
+        "localizedTitle": "日本語",
+        "flag": "https://api.langeek.co/v1/assets/flags/ja.png"
+      },
+      {
+        "code": "zh",
+        "title": "Chinese",
+        "localizedTitle": "汉语",
+        "flag": "https://api.langeek.co/v1/assets/flags/zh.png"
+      },
+      {
+        "code": "ko",
+        "title": "Korean",
+        "localizedTitle": "한국어",
+        "flag": "https://api.langeek.co/v1/assets/flags/ko.png"
+      },
+      {
+        "code": "pl",
+        "title": "Polish",
+        "localizedTitle": "język polski",
+        "flag": "https://api.langeek.co/v1/assets/flags/pl.png"
+      },
+      {
+        "code": "el",
+        "title": "Greek",
+        "localizedTitle": "Ελληνικά",
+        "flag": "https://api.langeek.co/v1/assets/flags/el.png"
+      },
+      {
+        "code": "ur",
+        "title": "Urdu",
+        "localizedTitle": "اردو",
+        "flag": "https://api.langeek.co/v1/assets/flags/ur.png"
+      },
+      {
+        "code": "bn",
+        "title": "Bengali",
+        "localizedTitle": "বাংলা",
+        "flag": "https://api.langeek.co/v1/assets/flags/bn.png"
+      },
+      {
+        "code": "nl",
+        "title": "Dutch",
+        "localizedTitle": "Nederlandse taal",
+        "flag": "https://api.langeek.co/v1/assets/flags/nl.png"
+      },
+      {
+        "code": "sv",
+        "title": "Swedish",
+        "localizedTitle": "svenska",
+        "flag": "https://api.langeek.co/v1/assets/flags/sv.png"
+      },
+      {
+        "code": "cs",
+        "title": "Czech",
+        "localizedTitle": "čeština",
+        "flag": "https://api.langeek.co/v1/assets/flags/cz.png"
+      },
+      {
+        "code": "ro",
+        "title": "Romanian",
+        "localizedTitle": "Română",
+        "flag": "https://api.langeek.co/v1/assets/flags/ro.png"
+      },
+      {
+        "code": "hu",
+        "title": "Hungarian",
+        "localizedTitle": "Magyar",
+        "flag": "https://api.langeek.co/v1/assets/flags/hu.png"
+      }
+    ]
+  }
+]
